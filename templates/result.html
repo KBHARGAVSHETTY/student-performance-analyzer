@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Performance Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="result-box">
+
+        <h2>Performance Report</h2>
+
+        <p class="student-name">Student: {{ name }}</p>
+
+        <div class="score-box">
+            <p>Average Score</p>
+            <h1>{{ average }}</h1>
+        </div>
+
+        {% if category == "Excellent" %}
+            <div class="badge excellent">{{ category }}</div>
+        {% elif category == "Average" %}
+            <div class="badge average">{{ category }}</div>
+        {% else %}
+            <div class="badge risk">{{ category }}</div>
+        {% endif %}
+
+        <a href="/" class="back-btn">Analyze Another Student</a>
+
+    </div>
+
+</body>
+</html>

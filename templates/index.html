@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <title>STUDENT PERFORMANCE ANALYZER</title>
+        
+    </head>
+   <body>
+
+    <form action="/submit" method="POST">
+        <h2>Student Performance Analyzer</h2>
+
+        <label>Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Math Marks</label>
+        <input type="number" name="math" required>
+
+        <label>Programming Marks</label>
+        <input type="number" name="programming" required>
+
+        <label>Communication Marks</label>
+        <input type="number" name="communication" required>
+
+        <button type="submit">Analyze Performance</button>
+    </form>
+
+</body>
+</html>
